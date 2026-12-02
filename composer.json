@@ -1,6 +1,7 @@
 {
-  "name": "bcgov/all-bootstrap-blocks",
+  "name": "bcgov-plugin/all-bootstrap-blocks",
   "type": "wordpress-plugin",
+  "version": "1.3.27",
   "require": {
     "composer/installers": "^1.0 || ^2.0"
   }
